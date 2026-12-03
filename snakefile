@@ -1,4 +1,6 @@
-configfile: os.path.join(workflow.basedir, "defaults/config.yaml")
+if not config:
+    configfile: os.path.join(workflow.basedir, "defaults/config.yaml")
+    
 containerized: config["containerized"]
 
 from datetime import date
